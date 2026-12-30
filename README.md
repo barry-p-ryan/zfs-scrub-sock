@@ -1,0 +1,1 @@
+Shell notifier for cron-scheduled ZFS scrubs reading status from a Unix socket. Prints UTC-only timestamps to stderr and signals degraded pools via exit code.
